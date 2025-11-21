@@ -39,6 +39,7 @@ export default function LandingPage({ onNavigate, onUserProfile }: LandingPagePr
     e.preventDefault();
     const profile: UserProfile = {
       name: formData.name,
+      email: formData.email,
       education: formData.education,
       experience: formData.experience,
       interests: formData.interests.split(',').map(i => i.trim()),
